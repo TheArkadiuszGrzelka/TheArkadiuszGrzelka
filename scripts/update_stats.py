@@ -25,8 +25,8 @@ END = "<!-- stats:end -->"
 SEARCH_CAP = 1000
 LTS_BRANCHES = {"v3.7-branch"}
 
-# Own organizations are not upstream work; dts2repl was dropped from the profile on purpose.
-EXCLUDED = "-user:TheArkadiuszGrzelka -user:ArivEmb -user:Flowtly-PSA -user:Dev-IT-Wise -repo:antmicro/dts2repl"
+# Own organizations are not upstream work; dts2repl and a personal Zephyr fork were dropped on purpose.
+EXCLUDED = "-user:TheArkadiuszGrzelka -user:ArivEmb -user:Flowtly-PSA -user:Dev-IT-Wise -repo:antmicro/dts2repl -repo:Siddharth-Vadapalli-at-TI/zephyr"
 
 # A repository missing here still gets a row, named after the repository.
 PROJECTS = {
